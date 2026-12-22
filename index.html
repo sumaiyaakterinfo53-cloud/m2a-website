@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M2A - Math to Achievement</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f1f5f9;
+ color:#172554;
+}
+header{
+ background:#101d43;
+ color:white;
+ padding:18px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:30px;font-weight:bold}
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:13px;
+ margin-left:10px;
+}
+.hero{
+ background:linear-gradient(135deg,#101d43,#2563eb);
+ color:white;
+ text-align:center;
+ padding:55px 15px;
+}
+.hero h1{font-size:30px}
+.hero p{line-height:1.7}
+.btn{
+ display:inline-block;
+ background:#f59e0b;
+ color:#101d43;
+ padding:12px 20px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:12px;
+}
+section{padding:35px 16px}
+h2{text-align:center;margin-bottom:22px}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:13px;
+}
+.card{
+ background:white;
+ padding:20px 14px;
+ border-radius:12px;
+ box-shadow:0 3px 12px #00000010;
+}
+.card h3{color:#2563eb}
+.card p{color:#64748b;font-size:14px;line-height:1.6}
+.features{background:#eaf0ff}
+.exam{
+ background:white;
+ padding:20px;
+ border-radius:12px;
+}
+.exam button{
+ background:#2563eb;
+ color:white;
+ border:0;
+ padding:12px 20px;
+ border-radius:8px;
+ margin-top:15px;
+}
+footer{
+ background:#101d43;
+ color:white;
+ text-align:center;
+ padding:25px;
+}
+@media(max-width:360px){
+ .grid{grid-template-columns:1fr}
+ nav a{margin-left:5px;font-size:11px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">M2A</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#courses">Courses</a>
+  <a href="#video">Video</a>
+  <a href="#pdf">PDF</a>
+  <a href="#exam">Exam</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>গণিত শিখুন সহজভাবে!</h1>
+ <p>Learn Smart. Practice More. Achieve More.</p>
+ <p>গণিত শেখা হোক আনন্দময় ও সহজ।</p>
+ <a class="btn" href="#courses">শেখা শুরু করো</a>
+</div>
+
+<section id="courses">
+ <h2>আমাদের কোর্স</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>Class 6–8</h3>
+   <p>গণিতের ভিত্তি মজবুত করো।</p>
+  </div>
+  <div class="card">
+   <h3>Class 9–10</h3>
+   <p>SSC গণিতের প্রস্তুতি নাও।</p>
+  </div>
+  <div class="card">
+   <h3>Class 11–12</h3>
+   <p>HSC গণিত শিখো সহজে।</p>
+  </div>
+  <div class="card">
+   <h3>Admission</h3>
+   <p>ভর্তি পরীক্ষার প্রস্তুতি নাও।</p>
+  </div>
+ </div>
+</section>
+
+<section class="features" id="video">
+ <h2>ভিডিও ক্লাস</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>Class 9 Mathematics</h3>
+   <p>অধ্যায়ভিত্তিক ভিডিও লেকচার।</p>
+   <p>ভিডিও লিংক পরে যুক্ত হবে।</p>
+  </div>
+  <div class="card">
+   <h3>Class 10 Mathematics</h3>
+   <p>গুরুত্বপূর্ণ অঙ্কের সমাধান।</p>
+   <p>ভিডিও লিংক পরে যুক্ত হবে।</p>
+  </div>
+ </div>
+</section>
+
+<section id="pdf">
+ <h2>PDF Notes</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>গণিতের সূত্র</h3>
+   <p>প্রয়োজনীয় সূত্র ও নোট।</p>
+   <p>PDF লিংক পরে যুক্ত হবে।</p>
+  </div>
+  <div class="card">
+   <h3>অনুশীলনী</h3>
+   <p>অধ্যায়ভিত্তিক প্রশ্ন ও সমাধান।</p>
+   <p>PDF লিংক পরে যুক্ত হবে।</p>
+  </div>
+ </div>
+</section>
+
+<section class="features" id="exam">
+ <h2>Online Exam</h2>
+ <div class="exam">
+  <h3>নমুনা গণিত পরীক্ষা</h3>
+  <p>প্রশ্ন: ৫ × ৬ = কত?</p>
+
+  <label><input type="radio" name="answer" value="25"> ২৫</label><br>
+  <label><input type="radio" name="answer" value="30"> ৩০</label><br>
+  <label><input type="radio" name="answer" value="35"> ৩৫</label><br>
+
+  <button onclick="checkAnswer()">উত্তর জমা দাও</button>
+  <p id="result"></p>
+ </div>
+</section>
+
+<section id="suggestion">
+ <h2>গুরুত্বপূর্ণ সাজেশন</h2>
+ <div class="card">
+  <h3>পরীক্ষার প্রস্তুতি</h3>
+  <p>এখানে পরীক্ষার সাজেশন ও গুরুত্বপূর্ণ প্রশ্ন প্রকাশ করা হবে।</p>
+ </div>
+</section>
+
+<footer>
+ <h2>M2A</h2>
+ <p>Math to Achievement</p>
+ <p>Learn Smart. Achieve More.</p>
+ <p>© 2026 M2A</p>
+</footer>
+
+<script>
+function checkAnswer(){
+ const selected=document.querySelector(
+ 'input[name="answer"]:checked'
+ );
+ const result=document.getElementById("result");
+
+ if(!selected){
+  result.innerText="আগে একটি উত্তর নির্বাচন করো।";
+ }else if(selected.value==="30"){
+  result.innerText="অভিনন্দন! তোমার উত্তর সঠিক।";
+ }else{
+  result.innerText="উত্তরটি সঠিক নয়। আবার চেষ্টা করো।";
+ }
+}
+</script>
+
+</body>
+</html>
