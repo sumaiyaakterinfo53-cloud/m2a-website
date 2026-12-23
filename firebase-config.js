@@ -1,9 +1,8 @@
-// Firebase Console > Project settings > Your apps > Web app > Config
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "তোমার_API_KEY",
+  authDomain: "তোমার_PROJECT_ID.firebaseapp.com",
+  projectId: "তোমার_PROJECT_ID",
+  storageBucket: "তোমার_STORAGE_BUCKET",
+  messagingSenderId: "তোমার_MESSAGING_SENDER_ID",
+  appId: "তোমার_APP_ID"
 };
